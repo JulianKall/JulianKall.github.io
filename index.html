@@ -130,6 +130,9 @@
   .btn.primary:hover{background:var(--amber); color:var(--navy-deep);}
   .rev{font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:40px; padding-top:20px; border-top:1px solid var(--hair);}
 
+  .skills-sheet{margin-top:40px;}
+  .specs.skills span.k{width:96px;}
+  .specs.skills{font-size:13px;}
   .top-bar{display:flex; justify-content:flex-end; padding:20px 0 0;}
   .top-bar .btn{font-size:12px; padding:9px 14px;}
 
@@ -149,7 +152,7 @@
       <div class="name">JULIAN KALLIGONIS</div>
       <div class="meta">
         DRAWN BY: J. KALLIGONIS<br>
-        REV: 2026.09 &nbsp;·&nbsp; STATE COLLEGE, PA
+        REV: 2026.11 &nbsp;·&nbsp; STATE COLLEGE, PA
       </div>
     </div>
     <p class="role">Mechanical engineering undergraduate at Penn State (Class of 2028), building toward <strong>aerospace and defense engineering</strong> roles — structures, propulsion, and systems work grounded in hands-on fabrication and test.</p>
@@ -157,6 +160,7 @@
       <span class="stamp">MECHANICAL ENGINEERING · PENN STATE</span>
       <span class="stamp">CLEARANCE-ELIGIBLE (U.S. CITIZEN)</span>
       <span class="stamp">DEAN'S LIST</span>
+      <span class="stamp">CSWA CERTIFIED</span>
     </div>
   </header>
 
@@ -164,8 +168,8 @@
     <div class="label">SHEET INDEX</div>
     <div class="index-list">
       <a href="#s01"><span class="num">01</span> ASME Battle Bots — Weapon System <span class="status">COMPLETE</span></a>
-      <a href="#s02"><span class="num">02</span> ASME VTOL Aircraft <span class="status">SCOPING · LEAD</span></a>
-      <a href="#s03"><span class="num">03</span> IREC Structures — Spaceport America Cup <span class="status">FLOWN · RUD</span></a>
+      <a href="#s02"><span class="num">02</span> ASME VTOL Aircraft <span class="status">IN DEVELOPMENT · LEAD</span></a>
+      <a href="#s03"><span class="num">03</span> IREC Structures — Nittany Rocket Labs <span class="status">FLOWN · RUD</span></a>
       <a href="#s04"><span class="num">04</span> Level 1 High-Power Rocketry Certification <span class="status">CERT PENDING</span></a>
       <a href="#s05"><span class="num">05</span> Paradigm Consulting Engineers — MEP Internship <span class="status">COMPLETE</span></a>
       <a href="#s06"><span class="num">06</span> 5" FPV Drone — Independent Build <span class="status">COMPLETE</span></a>
@@ -173,6 +177,7 @@
       <a href="#s08"><span class="num">08</span> Phone Stand — CAD Iteration <span class="status">COMPLETE</span></a>
       <a href="#s09"><span class="num">09</span> Speedcubing Timer &amp; Stats Site <span class="status">LIVE</span></a>
       <a href="#s10"><span class="num">10</span> SOLIDWORKS Design Associate (CSWA) <span class="status">CERTIFIED</span></a>
+      <a href="#skills"><span class="num">—</span> Skills &amp; Coursework <span class="status">NOTES</span></a>
     </div>
   </nav>
 
@@ -211,18 +216,21 @@
           <div class="sheet-no">SHEET 02 / 10</div>
           <h2>ASME VTOL Aircraft</h2>
         </div>
-        <div class="status-tag">STATUS: SCOPING · LEAD</div>
+        <div class="status-tag">STATUS: IN DEVELOPMENT · LEAD</div>
       </div>
       <div class="sheet-grid">
         <img class="single-img wide" src="img14_vtol_presentation.jpg" alt="Presenting the VTOL aircraft project to the ASME team">
         <div>
           <div class="specs">
             <div><span class="k">ROLE</span><span class="v">Project lead, 2026–2027</span></div>
-            <div><span class="k">PHASE</span><span class="v">Scope and timeline definition</span></div>
-            <div><span class="k">BUDGET</span><span class="v">$1,500, across 4 subteams</span></div>
+            <div><span class="k">CONFIG</span><span class="v">Quadplane — vertical lift + fixed-wing cruise</span></div>
+            <div><span class="k">AVIONICS</span><span class="v">Pixhawk 6C, ArduPilot QuadPlane</span></div>
+            <div><span class="k">BUDGET</span><span class="v">$1,500 · 32-week timeline</span></div>
+            <div><span class="k">TEAM</span><span class="v">40+ members</span></div>
           </div>
-          <p>Leading a team of engineering students to research, design, manufacture, and automate a VTOL aircraft for the 2026–2027 cycle — managing a $1,500 project budget and coordinating subteams spanning airframe, propulsion, avionics, and payload systems.</p>
-          <p>Current work is early-phase: defining project scope and building out the development timeline ahead of design work, alongside a personal drone build in preparation for the September start.</p>
+          <p>Leading a team of 40+ engineering students to design, build, and fly a VTOL quadplane for the 2026–2027 cycle on a $1,500 budget and a 32-week timeline. I own the system architecture and work the tradeoffs between propulsion, structure, mass, and avionics across the airframe, propulsion, avionics, and payload subteams.</p>
+          <p>While flight electronics ship, I'm assisting the structures team with FEA on the motor mounts, teaching the aero team ANSYS Fluent for airfoil selection, and building a static thrust stand with the propulsion team.</p>
+          <div class="note">NOTE: in development — the aircraft has not flown yet.</div>
         </div>
       </div>
     </article>
@@ -231,7 +239,7 @@
       <div class="sheet-head">
         <div>
           <div class="sheet-no">SHEET 03 / 10</div>
-          <h2>IREC Structures — Spaceport America Cup</h2>
+          <h2>IREC Structures — Nittany Rocket Labs</h2>
         </div>
         <div class="status-tag">STATUS: FLOWN · RUD</div>
       </div>
@@ -242,12 +250,14 @@
         </div>
         <div>
           <div class="specs">
-            <div><span class="k">SCOPE</span><span class="v">Composite airframe fabrication</span></div>
-            <div><span class="k">EVENT</span><span class="v">Spaceport America Cup (IREC)</span></div>
-            <div><span class="k">ROLE</span><span class="v">Structures team</span></div>
+            <div><span class="k">VEHICLE</span><span class="v">"Judith" — 30,000 ft target</span></div>
+            <div><span class="k">EVENT</span><span class="v">Spaceport America Cup (IREC) 2026, Midland, TX</span></div>
+            <div><span class="k">ROLE</span><span class="v">Structures team member</span></div>
+            <div><span class="k">METHODS</span><span class="v">Wet carbon fiber layup, OpenRocket</span></div>
           </div>
-          <p>Contributed to fabrication of the composite airframe for the team's competition rocket. During flight, the vehicle suffered a rapid unplanned disassembly (RUD) driven by aeroelastic divergence in the fin assembly.</p>
-          <p>This is presented as a failure-analysis story: the divergence pointed to a fin-stiffness margin that wasn't sized conservatively enough for the flight regime — a concrete, technical lesson in structural margins under aerodynamic load, not just fabrication.</p>
+          <p>Built primary composite structures for Judith, Nittany Rocket Labs' high-power competition rocket: wet carbon fiber layups for the body tube, motor tube, and fin can, plus fin tips and the nose cone. Used OpenRocket to check stability and flight performance as the design changed.</p>
+          <p>Judith passed technical inspection and reached roughly 14,000 ft before a rapid unscheduled disassembly (RUD): aeroelastic divergence in the fin assembly at max velocity. I present it as a failure-analysis story. The fin-stiffness margin wasn't sized conservatively enough for the flight regime, which taught me that flight hardware depends on structural margin and manufacturing discipline (layup, cure, inspection) as much as on the design itself.</p>
+          <p>This year the team is building a speed-focused design with a Mach 3 goal, and I'm researching solutions for fin flutter.</p>
         </div>
       </div>
     </article>
@@ -311,10 +321,14 @@
         </div>
         <div>
           <div class="specs">
-            <div><span class="k">SCOPE</span><span class="v">5" freestyle FPV quad, independent build</span></div>
-            <div><span class="k">SYSTEMS</span><span class="v">Frame, FC/ESC stack, VTX, wiring</span></div>
+            <div><span class="k">SCOPE</span><span class="v">5" 6S FPV quad, independent build</span></div>
+            <div><span class="k">FRAME</span><span class="v">TANQ 2.5</span></div>
+            <div><span class="k">POWER</span><span class="v">T-Motor Velox AIO stack, REVO 5 motors</span></div>
+            <div><span class="k">LINK</span><span class="v">Foxeer VTX (SmartAudio), analog, ELRS</span></div>
+            <div><span class="k">GROUND</span><span class="v">Skyzone Cobra SD, RadioMaster Pocket</span></div>
           </div>
-          <p>Independently designed, built, and tuned a 5" 6S FPV quadcopter — integrating flight controller, ESCs, and brushless motors through hand-soldered power connections, with firmware configured in Betaflight.</p>
+          <p>Independently built and tuned a 5" 6S FPV quadcopter. I hand-soldered the ESC and motor connections with 18AWG silicone wire, checked capacitor polarity, and configured the firmware in Betaflight and BLHeli.</p>
+          <p>I set up the Foxeer VTX over SmartAudio and matched its frequency to the goggles. I also selected the LiPo batteries and charger and worked through the FAA TRUST and registration requirements. The build also served as hands-on prep for leading the VTOL project.</p>
           <div class="note">NOTE: diagnosed a VTX reliability issue traced to a missing antenna; replacement unit arrived and resolved the issue.</div>
         </div>
       </div>
@@ -334,8 +348,11 @@
           <div class="specs">
             <div><span class="k">COURSE</span><span class="v">ME 300</span></div>
             <div><span class="k">SCOPE</span><span class="v">Thermodynamic cycle analysis</span></div>
+            <div><span class="k">UNIT</span><span class="v">Taurus 60 gas turbine, 5,670 kW CHP</span></div>
+            <div><span class="k">TOOLS</span><span class="v">Hand calculations, Excel</span></div>
           </div>
-          <p>Analyzed Penn State's West Campus Steam Plant using Brayton cycle thermodynamics as part of ME 300 coursework, evaluating cycle performance against real plant parameters.</p>
+          <p>Ran ideal and non-ideal Brayton cycle analyses of the Taurus 60 gas turbine at Penn State's West Campus Steam Plant for ME 300, then checked the model against a full day of operating data from the plant's monitoring system.</p>
+          <p>The ideal cycle predicted 51.1% thermal efficiency, while measured efficiency ran 19.7–29.9%. Adding the measured compressor and turbine isentropic efficiencies (80.4% and 90%) brought the prediction down to 37.6%, and the model's turbine exhaust temperatures matched the measured values.</p>
         </div>
       </div>
     </article>
@@ -356,8 +373,9 @@
         <div>
           <div class="specs">
             <div><span class="k">SCOPE</span><span class="v">Parametric CAD design iteration</span></div>
+            <div><span class="k">MFG</span><span class="v">3D printed, PLA</span></div>
           </div>
-          <p>Designed and iterated a phone stand through successive CAD revisions, refining geometry and fit through multiple design passes.</p>
+          <p>Designed and 3D printed a phone stand over two iterations. V2 replaced V1's bulky frame, sharp edges, and undersized charging cutout with a more compact, ergonomic design and a working charging-port cutout.</p>
         </div>
       </div>
     </article>
@@ -412,6 +430,24 @@
 
   </section>
 
+  <section class="sheet skills-sheet" id="skills">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-no">GENERAL NOTES</div>
+        <h2>Skills &amp; Coursework</h2>
+      </div>
+    </div>
+    <div class="specs skills">
+      <div><span class="k">CAD</span><span class="v">SOLIDWORKS (CSWA), Fusion 360, AutoCAD</span></div>
+      <div><span class="k">ANALYSIS</span><span class="v">FEA, CFD (SOLIDWORKS Flow Simulation, ANSYS Fluent), MATLAB, OpenRocket, Excel</span></div>
+      <div><span class="k">FAB</span><span class="v">Wet carbon fiber layup, 3D printing, laser cutting, soldering</span></div>
+      <div><span class="k">AVIONICS</span><span class="v">Pixhawk / ArduPilot, Betaflight, BLHeli, ELRS</span></div>
+      <div><span class="k">MEP</span><span class="v">ASHRAE 62.1 ventilation, duct sizing, panel load scheduling, Bluebeam</span></div>
+      <div><span class="k">COURSES</span><span class="v">ME 300 (Brayton cycle analysis), ME 330 Computational Tools (CFD in SOLIDWORKS Flow Simulation), ME 348, MATSE 259, IE 312, CMPSC 200 (MATLAB)</span></div>
+      <div><span class="k">SPRING 27</span><span class="v">ME 320 Fluid Mechanics, ME 340, ME 360, ME 454 Mechatronics, ME 490, technical writing</span></div>
+    </div>
+  </section>
+
   <footer id="contact">
     <div class="sheet contact-sheet">
       <h2>Get in touch</h2>
@@ -421,7 +457,7 @@
         <a class="btn" href="mailto:jjk6882@psu.edu">EMAIL</a>
         <a class="btn" href="https://www.linkedin.com/in/julian-kalligonis-me/" target="_blank" rel="noopener">LINKEDIN</a>
       </div>
-      <div class="rev">SHEET SET: JK-PORTFOLIO-2026 &nbsp;·&nbsp; 10 SHEETS &nbsp;·&nbsp; REV 2026.09</div>
+      <div class="rev">SHEET SET: JK-PORTFOLIO-2026 &nbsp;·&nbsp; 10 SHEETS &nbsp;·&nbsp; REV 2026.11</div>
     </div>
   </footer>
 
